@@ -1,0 +1,41 @@
+# Engineering Reliability Around AI Coding Agents
+
+A browser-based presentation by Antão Almada, Chief Architect at NTT DATA. The deck is designed for a 45-minute talk, with Q&A separate. It includes presenter notes, animated diagrams, transitions, and a static [PDF](./reliable-ai-code.pdf).
+
+## Run the presentation
+
+Use Node.js 20.19+ or 22.12+.
+
+```bash
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Use the arrow keys or space bar to navigate, and press `S` for the speaker view and notes. Speaker view requires the local server and may require allowing pop-ups. Press `Esc` for the slide overview.
+
+The deck is bundled locally and does not require an internet connection to present. The reference links open external websites. Motion is reduced when the operating system requests reduced motion.
+
+## Build and preview
+
+```bash
+npm run build
+npm run preview
+```
+
+The build checks TypeScript and creates the production site in `dist/`. Open the URL printed by the preview command to present the production build.
+
+## Export a PDF
+
+1. Start the development or preview server.
+2. Open its URL in Chrome or Microsoft Edge with `?print-pdf` appended, for example `http://localhost:5173/?print-pdf`.
+3. Print to PDF with landscape orientation, no margins, and background graphics enabled.
+
+All fragments appear on their slide in the static PDF. The presentation's speaker notes are not included. The included `reliable-ai-code.pdf` is a static export; regenerate it after changing slide content or visuals.
+
+## Edit the deck
+
+- `src/main.ts` contains the slides, diagrams, citations, and primary presenter notes.
+- `src/extended-notes.ts` contains additional presenter notes in slide order.
+- `src/style.css` defines the visual system, motion, and print styling.
+
+Keep the number and order of extended notes aligned with the slides. Review linked primary sources when updating technical claims, and test the browser presentation and PDF after changes.
