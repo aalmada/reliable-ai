@@ -240,10 +240,10 @@ const slides: Slide[] = [
     title: 'Deterministic tools make AI output more trustworthy.',
     lead: 'Models can vary between attempts. Configured checks make the verification repeatable.',
     body: `<div class="cards four">
-      ${card('01', 'Repeatable', 'The same rule, input, and configuration produce the same deterministic check.')}
-      ${card('02', 'Higher quality', 'Catch regressions, risky patterns, duplication, and unnecessary complexity.')}
-      ${card('03', 'Predictable', 'Turn team expectations into explicit pass/fail evidence and reviewable gates.')}
-      ${card('04', 'Token-efficient', 'Run locally or in CI without consuming model input or output tokens.')}
+      ${card('01', 'Repeatable', 'The same rule, input, and configuration produce the same deterministic check.', 'fragment')}
+      ${card('02', 'Higher quality', 'Catch regressions, risky patterns, duplication, and unnecessary complexity.', 'fragment')}
+      ${card('03', 'Predictable', 'Turn team expectations into explicit pass/fail evidence and reviewable gates.', 'fragment')}
+      ${card('04', 'Token-efficient', 'Run locally or in CI without consuming model input or output tokens.', 'fragment')}
     </div><div class="bottom-callout">Models <strong>propose.</strong> Deterministic tools <strong>verify.</strong></div>`,
     notes: `The tools presented so far provide a different kind of evidence from the model. With the same source, rule set, and configuration, deterministic tools such as formatters, analyzers, tests, indexers, and quality gates follow repeatable procedures. That makes their findings easier to compare over time and turns implicit team expectations into observable checks. This improves result quality by catching regressions, risky patterns, duplication, and unnecessary complexity before review. It also makes the workflow more predictable because the team can define a clear completion gate. Running those tools does not consume model input, reasoning, or output tokens, although it still requires local or CI compute time. The model remains valuable for proposing a change; deterministic tools verify what the proposal actually does.`
   },
@@ -253,10 +253,10 @@ const slides: Slide[] = [
     lead: 'Turn the workflow into shared, executable agent infrastructure.',
     className: 'agent-guidance',
     body: `<div class="cards four">
-      ${card('INSTRUCTIONS', 'AGENTS.md', 'Durable project rules, commands, boundaries, and the definition of done.')}
-      ${card('SKILL', 'SKILL.md', 'A reusable procedure the agent loads for a matching task.')}
-      ${card('AGENT', '.agent.md', 'A focused role with selected tools, permissions, and behavior.')}
-      ${card('HOOK', 'Hooks', 'Lifecycle automation that checks, blocks, or adds context.')}
+      ${card('INSTRUCTIONS', 'AGENTS.md', 'Durable project rules, commands, boundaries, and the definition of done.', 'fragment')}
+      ${card('SKILL', 'SKILL.md', 'A reusable procedure the agent loads for a matching task.', 'fragment')}
+      ${card('AGENT', '.agent.md', 'A focused role with selected tools, permissions, and behavior.', 'fragment')}
+      ${card('HOOK', 'Hooks', 'Lifecycle automation that checks, blocks, or adds context.', 'fragment')}
     </div><div class="bottom-callout">Instructions define policy. Skills teach procedure. Agents specialize. Hooks <strong>enforce the critical path.</strong></div>`,
     notes: `Tools do not help if the agent cannot find or apply them consistently. AGENTS.md provides durable, repository-specific instructions such as the commands to run, where important code lives, and what must pass before completion. A SKILL.md packages a reusable procedure and is selected when the task matches its description. A custom .agent.md defines a focused specialist role with the tools and boundaries it should use. Hooks intercept lifecycle events—such as before or after a tool call or at session boundaries—to inject context, validate actions, log evidence, or block an unsafe step. These mechanisms complement one another. Start with concise instructions, extract repeated procedures into skills, delegate specialized work to agents, and use hooks for checks that must happen programmatically.`
   },
