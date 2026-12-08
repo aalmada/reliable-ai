@@ -1,6 +1,6 @@
 # Engineering Reliability Around AI Coding Agents
 
-A browser-based presentation by Antão Almada, Chief Architect at NTT DATA. The deck is designed for a 45-minute talk, with Q&A separate. It includes presenter notes, animated diagrams, transitions, and a static [PDF](./reliable-ai-code.pdf).
+A browser-based presentation by Antão Almada, Chief Architect at NTT DATA. The deck is designed for a 20-minute talk, with Q&A separate. It includes presenter notes, animated diagrams, transitions, and a static [PDF](./reliable-ai-code.pdf).
 
 ## Run the presentation
 
@@ -23,6 +23,12 @@ npm run preview
 ```
 
 The build checks TypeScript and creates the production site in `dist/`. Open the URL printed by the preview command to present the production build.
+
+## Publish to GitHub Pages
+
+The [Pages workflow](./.github/workflows/deploy-pages.yml) builds and deploys the presentation from `main`. It publishes the production site in `dist/` and includes the current light-theme `reliable-ai-code.pdf`.
+
+In the repository settings, open **Pages** and select **GitHub Actions** as the build and deployment source. Pushes to `main` deploy automatically; use **Run workflow** in the Actions tab to deploy manually.
 
 ## Export a PDF
 
