@@ -318,7 +318,10 @@ const applyTheme = (theme: Theme) => {
 };
 
 const savedTheme = localStorage.getItem('presentation-theme');
-applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+const requestedTheme = new URLSearchParams(window.location.search).get('theme');
+applyTheme(requestedTheme === 'light' || requestedTheme === 'dark'
+  ? requestedTheme
+  : savedTheme === 'light' ? 'light' : 'dark');
 themeToggle.addEventListener('click', () => applyTheme(document.body.dataset.theme === 'light' ? 'dark' : 'light'));
 
 container.innerHTML = slides.map((slide, index) => `
@@ -330,7 +333,13 @@ container.innerHTML = slides.map((slide, index) => `
         ${slide.lead ? `<p class="lead">${slide.lead}</p>` : ''}
         <div class="slide-body">${slide.body}</div>
       </div>
-      <footer class="slide-footer"><span>ENGINEERING RELIABILITY AROUND AI CODING AGENTS</span><span>${slide.source ?? 'ANTÃO ALMADA · ANTAOALMADA.DEV'}</span></footer>
+      <footer class="slide-footer">
+        <span>ENGINEERING RELIABILITY AROUND AI CODING AGENTS</span>
+        <span class="slide-footer-meta">
+          <a class="license-link" href="https://creativecommons.org/licenses/by/4.0/" aria-label="Creative Commons Attribution 4.0 license">© Antão Almada · CC BY 4.0 ↗</a>
+          ${slide.source ? `<span class="footer-separator" aria-hidden="true">·</span><span>${slide.source}</span>` : ''}
+        </span>
+      </footer>
     </div>
     <aside class="notes"><p>${slide.notes}</p><p>${extendedNotes[index]}</p></aside>
   </section>`).join('');
