@@ -104,13 +104,15 @@ const slides: Slide[] = [
     chapter: 'The question',
     title: 'Generative AI can help. It can also get in the way.',
     lead: 'Useful output is not the same as reliable software.',
-    body: `<div class="cards four">
-      ${card('01', 'Hallucinate', 'Invent APIs, behaviors, or evidence that do not exist.', 'fragment')}
-      ${card('02', 'Lose constraints', 'Miss or forget instructions and earlier decisions.', 'fragment')}
-      ${card('03', 'Duplicate code', 'Recreate logic that is already in the codebase.', 'fragment')}
-      ${card('04', 'Add complexity', 'Turn a small change into a larger, fragile solution.', 'fragment')}
+    className: 'question-risks',
+    body: `<div class="cards five">
+      ${card('01', 'Non-determinism', 'The same request can yield different wording, structure, or implementation choices.', 'fragment')}
+      ${card('02', 'Hallucinate', 'Invent APIs, behaviors, or evidence that do not exist.', 'fragment')}
+      ${card('03', 'Lose constraints', 'Miss or forget instructions and earlier decisions.', 'fragment')}
+      ${card('04', 'Duplicate code', 'Recreate logic that is already in the codebase.', 'fragment')}
+      ${card('05', 'Add complexity', 'Turn a small change into a larger, fragile solution.', 'fragment')}
     </div><div class="bottom-callout">How can we <strong>reduce these behaviors</strong> without losing the benefits?</div>`,
-    notes: `Generative AI can be a powerful collaborator: it can explain unfamiliar code, propose alternatives, automate repetitive work, and accelerate implementation. But a plausible result is not automatically a reliable result. It can invent APIs or evidence, lose an instruction during a long interaction, fail to discover an existing implementation, or over-engineer a local fix. Human developers can make similar mistakes; these are not unique to AI. The useful question for the rest of the talk is how the surrounding system can make such failures less likely and easier to detect.`
+    notes: `Generative AI can be a powerful collaborator: it can explain unfamiliar code, propose alternatives, automate repetitive work, and accelerate implementation. But a plausible result is not automatically a reliable result. The same request can produce different wording, structure, or implementation choices across attempts. The model can also invent APIs or evidence, lose an instruction during a long interaction, fail to discover an existing implementation, or over-engineer a local fix. Human developers can make similar mistakes; these are not unique to AI. The useful question for the rest of the talk is how the surrounding system can make such failures less likely and easier to detect.`
   },
   {
     chapter: 'The question',

@@ -319,7 +319,7 @@
 .budget-row > div { height: 38px; border: 1px solid #2e4a42; border-radius: 5px; background: #111f21; }
 .budget-row i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #3c876b, #9deac0); }
 
-.cards { display: grid; gap: 20px; }.cards.four { grid-template-columns: repeat(4, 1fr); }.cards.three { grid-template-columns: repeat(3, 1fr); }
+.cards { display: grid; gap: 20px; }.cards.four { grid-template-columns: repeat(4, 1fr); }.cards.five { grid-template-columns: repeat(5, 1fr); }.cards.three { grid-template-columns: repeat(3, 1fr); }
 .card { min-height: 270px; padding: 30px; border: 1px solid #2b4441; border-radius: 12px; background: #101e22; }
 .card-number { color: #85dcb0; font-size: 16px; font-weight: 700; letter-spacing: .13em; }
 .card h3 { margin-top: 38px; font-size: 27px; }.card p { margin-top: 16px; color: #a7bbb6; font-size: 22px; line-height: 1.4; }
@@ -350,6 +350,14 @@
 .duplication-complexity .tool-duo .duo-card { min-height: 300px; padding: 28px 34px; }
 .duplication-complexity .tool-duo p { font-size: 22px; }
 .duplication-complexity .bottom-callout { margin-top: 26px !important; padding: 18px 28px; font-size: 22px !important; }
+.question-risks .slide-content { padding-top: 42px; }
+.question-risks .slide-body { margin-top: 34px; }
+.question-risks .cards { gap: 14px; }
+.question-risks .card { min-height: 270px; padding: 24px 22px; }
+.question-risks .card-number { font-size: 13px; }
+.question-risks .card h3 { margin-top: 32px; font-size: 23px; }
+.question-risks .card p { font-size: 18px; line-height: 1.38; }
+.question-risks .bottom-callout { margin-top: 26px !important; padding: 18px 28px; font-size: 22px !important; }
 .agent-guidance .slide-content { padding-top: 42px; }
 .agent-guidance .slide-body { margin-top: 34px; }
 .agent-guidance .card { min-height: 260px; padding: 27px 28px; }
