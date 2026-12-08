@@ -10,7 +10,7 @@ The browser deck includes presenter notes, animated diagrams, transitions, dark 
 
 - **Live deck:** <https://antaoalmada.dev/reliable-ai/>
 - **Downloadable PDF:** [reliable-ai-code.pdf](./reliable-ai-code.pdf)
-- **Duration:** 20 minutes, plus Q&A
+- **Duration:** 17 slides in 20 minutes, plus Q&A
 
 The presentation is available as a self-contained Reveal.js site and can be read offline after cloning the repository.
 

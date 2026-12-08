@@ -235,6 +235,18 @@ const slides: Slide[] = [
   },
   {
     chapter: '03 / Finding evidence',
+    title: 'Deterministic tools make AI output more trustworthy.',
+    lead: 'Models can vary between attempts. Configured checks make the verification repeatable.',
+    body: `<div class="cards four">
+      ${card('01', 'Repeatable', 'The same rule, input, and configuration produce the same deterministic check.')}
+      ${card('02', 'Higher quality', 'Catch regressions, risky patterns, duplication, and unnecessary complexity.')}
+      ${card('03', 'Predictable', 'Turn team expectations into explicit pass/fail evidence and reviewable gates.')}
+      ${card('04', 'Token-efficient', 'Run locally or in CI without consuming model input or output tokens.')}
+    </div><div class="bottom-callout">Models <strong>propose.</strong> Deterministic tools <strong>verify.</strong></div>`,
+    notes: `The tools presented so far provide a different kind of evidence from the model. With the same source, rule set, and configuration, deterministic tools such as formatters, analyzers, tests, indexers, and quality gates follow repeatable procedures. That makes their findings easier to compare over time and turns implicit team expectations into observable checks. This improves result quality by catching regressions, risky patterns, duplication, and unnecessary complexity before review. It also makes the workflow more predictable because the team can define a clear completion gate. Running those tools does not consume model input, reasoning, or output tokens, although it still requires local or CI compute time. The model remains valuable for proposing a change; deterministic tools verify what the proposal actually does.`
+  },
+  {
+    chapter: '03 / Finding evidence',
     title: 'How do we tell agents to use the whole system?',
     lead: 'Turn the workflow into shared, executable agent infrastructure.',
     className: 'agent-guidance',
@@ -319,9 +331,10 @@ const applyTheme = (theme: Theme) => {
 
 const savedTheme = localStorage.getItem('presentation-theme');
 const requestedTheme = new URLSearchParams(window.location.search).get('theme');
-applyTheme(requestedTheme === 'light' || requestedTheme === 'dark'
+const initialTheme: Theme = requestedTheme === 'light' || requestedTheme === 'dark'
   ? requestedTheme
-  : savedTheme === 'light' ? 'light' : 'dark');
+  : savedTheme === 'light' ? 'light' : 'dark';
+applyTheme(initialTheme);
 themeToggle.addEventListener('click', () => applyTheme(document.body.dataset.theme === 'light' ? 'dark' : 'light'));
 
 container.innerHTML = slides.map((slide, index) => `
