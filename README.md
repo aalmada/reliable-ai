@@ -1,6 +1,22 @@
 # Engineering Reliability Around AI Coding Agents
 
-A browser-based presentation by Antão Almada, Chief Architect at NTT DATA. The deck is designed for a 20-minute talk, with Q&A separate. It includes presenter notes, animated diagrams, transitions, and a static [PDF](./reliable-ai-code.pdf).
+A 20-minute presentation by Antão Almada on how to make AI-assisted software more predictable without trying to make the model deterministic.
+
+The talk focuses on engineering the system around the model: selecting relevant source context, enforcing repeatable checks, preventing duplication and unnecessary complexity, and giving coding agents the instructions, skills, tools, and quality gates needed to finish work reliably. It covers context limits, code intelligence with `codebase-memory-mcp`, .NET formatters and Roslyn analyzers, tests, SonarQube, Deslop, AGENTS.md, agent skills, hooks, Intelligentium, and APM.
+
+The browser deck includes presenter notes, animated diagrams, transitions, dark and light themes, and a static [PDF](./reliable-ai-code.pdf). Q&A is separate.
+
+## Presentation
+
+- **Live deck:** <https://antaoalmada.dev/reliable-ai/>
+- **Downloadable PDF:** [reliable-ai-code.pdf](./reliable-ai-code.pdf)
+- **Duration:** 20 minutes, plus Q&A
+
+The presentation is available as a self-contained Reveal.js site and can be read offline after cloning the repository.
+
+## License
+
+The original presentation content and PDF are licensed under [CC BY 4.0](./LICENSE). Third-party software, links, trademarks, and referenced materials retain their respective licenses.
 
 ## Run the presentation
 
