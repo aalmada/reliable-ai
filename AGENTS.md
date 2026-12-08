@@ -20,4 +20,8 @@ This repository contains a TypeScript and Reveal.js presentation built with Vite
 - Verify factual claims against linked sources and distinguish illustrative visuals from measurements.
 - Run `npm run build`; check affected slides in a browser. After content or visual changes, regenerate `reliable-ai-code.pdf` in the light theme and verify the PDF has one page per slide with clickable source links.
 - Keep animation readable and secondary to slide content. Do not add motion that overrides `prefers-reduced-motion`.
+- Preserve Pages-compatible relative asset paths in Vite and generated `dist/`.
+- Keep `.github/workflows/deploy-pages.yml` publishing `dist/` plus the committed light-theme PDF from `main`.
+- Keep `.github/workflows/attach-pdf-to-release.yml` attaching `reliable-ai-code.pdf` from the published tag; create releases only after the release commit is pushed.
+- After a Pages or release change, verify the workflow, public site, PDF download, one-page-per-slide count, and clickable PDF links.
 - Do not hand-edit `package-lock.json`; update dependencies with npm. Do not add secrets to the project.
