@@ -578,6 +578,21 @@ body[data-theme="light"] .synapse-impulse { fill: #2e8059; filter: drop-shadow(0
 
 @media print {
   .theme-toggle { display: none !important; }
+  .reveal .slides section,
+  .reveal .slides section.present,
+  .reveal .slides section.past,
+  .reveal .slides section.future,
+  .reveal .slides section.present .slide-content,
+  .reveal .slides section.present .slide-body > * {
+    filter: none !important;
+    opacity: 1 !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal .slides section .slide-inner::before,
+  .reveal .slides section .slide-inner::after {
+    display: none !important;
+  }
   .reveal .slides section .slide-inner { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .reveal .controls, .reveal .progress { display: none !important; }
   .reveal section .graph path { animation: none !important; stroke-dasharray: none !important; }

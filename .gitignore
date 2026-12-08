@@ -5,6 +5,7 @@ apm_modules/
 # Presentation dependencies and build output
 node_modules/
 dist/
+.venv/
 
 # Local tool state and caches
 .apm-local/

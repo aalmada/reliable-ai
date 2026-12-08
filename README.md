@@ -30,13 +30,15 @@ The [Pages workflow](./.github/workflows/deploy-pages.yml) builds and deploys th
 
 In the repository settings, open **Pages** and select **GitHub Actions** as the build and deployment source. Pushes to `main` deploy automatically; use **Run workflow** in the Actions tab to deploy manually.
 
+When a GitHub Release is published from a tag, the [release PDF workflow](./.github/workflows/attach-pdf-to-release.yml) attaches that tag's light-theme `reliable-ai-code.pdf`.
+
 ## Export a PDF
 
 1. Start the development or preview server.
 2. Open its URL in Chrome or Microsoft Edge with `?print-pdf` appended, for example `http://localhost:5173/?print-pdf`.
 3. Print to PDF with landscape orientation, no margins, and background graphics enabled.
 
-All fragments appear on their slide in the static PDF. The presentation's speaker notes are not included. The included `reliable-ai-code.pdf` is a static export; regenerate it after changing slide content or visuals.
+All fragments appear on their slide in the static PDF. Hyperlinks remain clickable. The presentation's speaker notes are not included. The included `reliable-ai-code.pdf` is a static export; regenerate it in the light theme after changing slide content or visuals, and verify that it has one page per slide.
 
 ## Edit the deck
 

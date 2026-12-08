@@ -1,0 +1,26 @@
+name: Attach presentation PDF to release
+
+on:
+  release:
+    types:
+      - published
+
+permissions:
+  contents: write
+
+jobs:
+  attach-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - name: Verify PDF exists
+        run: test -f reliable-ai-code.pdf
+
+      - name: Attach PDF to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" reliable-ai-code.pdf --clobber
