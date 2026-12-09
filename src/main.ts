@@ -262,11 +262,40 @@ const slides: Slide[] = [
   },
   {
     chapter: '03 / Finding evidence',
-    title: 'Use ready-made expertise from Intelligentium.',
-    lead: 'An AI plugin marketplace that makes skills, agents, and hooks reusable across projects.',
+    title: 'AI plugins need a portable package format.',
+    lead: 'Agent Plugins v1 gives skills and MCP servers one vendor-neutral structure across compatible clients.',
+    className: 'agent-plugins',
+    body: `<div class="agent-plugin-layout">
+      <div class="package-tree">
+        <span class="eyebrow">PORTABLE PACKAGE</span>
+        <div class="terminal">
+          <b>my-plugin/</b><br/>
+          ├── <span>plugin.json</span><br/>
+          ├── <span>skills/</span><br/>
+          │&nbsp;&nbsp;&nbsp;└── summarize/<br/>
+          │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── SKILL.md<br/>
+          ├── <span>mcp.json</span><br/>
+          └── <span>com.example.client/</span><br/>
+          &nbsp;&nbsp;&nbsp;&nbsp;└── hooks/
+        </div>
+      </div>
+      <div class="plugin-contract">
+        <div><span>01</span><strong>Manifest</strong><p><code>plugin.json</code> identifies the package and its target specification version.</p></div>
+        <div><span>02</span><strong>Skills</strong><p><code>skills/</code> discovers reusable Agent Skills in a fixed location.</p></div>
+        <div><span>03</span><strong>MCP servers</strong><p><code>mcp.json</code> describes portable server connections and transport.</p></div>
+        <div><span>04</span><strong>Client extension</strong><p>Reverse-domain namespaces hold hooks or other client-owned behavior.</p></div>
+      </div>
+    </div><div class="bottom-callout">The standard defines an interoperability floor. Distribution, permissions, installation, and client UX <strong>remain separate choices.</strong></div>`,
+    source: `<a href="https://agent-plugins.org/">Agent Plugins ↗</a> &nbsp; · &nbsp; <a href="https://agent-plugins.org/specification">v1 specification ↗</a>`,
+    notes: `The preceding slide introduced the local mechanisms that help an agent use a repository's full reliability workflow. Agent Plugins addresses the next question: how can reusable components move between compatible clients without being rearranged for every vendor? Version 1 defines a plugin as a directory with a required plugin.json manifest, Agent Skills discovered under skills, and optional MCP server configuration in mcp.json. Other behavior, including agents or hooks, is outside the portable v1 component set and can be represented through a client-owned extension namespace. The standard intentionally does not prescribe distribution, installation, permissions, or user experience. That separation creates the segue to marketplaces: a package contract creates portability, while a catalog can make packages discoverable.`
+  },
+  {
+    chapter: '03 / Finding evidence',
+    title: 'A plugin standard creates portability. A marketplace creates discoverability.',
+    lead: 'Intelligentium catalogs versioned capabilities that teams can review and install through APM.',
     className: 'intelligentium-marketplace',
     body: `<div class="split">
-      <div class="marketplace-copy"><span class="eyebrow">INTELLIGENTIUM.AI</span><h3>Install capabilities, not another prompt.</h3><p>Versioned plugins ship a predictable structure for skills, agents, hooks, MCP servers, and tools.</p><div class="terminal command"><span>$ apm install agent-authoring@intelligentium</span></div></div>
+      <div class="marketplace-copy"><span class="eyebrow">INTELLIGENTIUM.AI</span><h3>Find capabilities, not another prompt.</h3><p>Browse reusable capabilities for authoring, project intelligence, .NET, VS Code, and related workflows.</p><div class="terminal command"><span>$ apm install agent-authoring@intelligentium</span></div></div>
       <div class="capability-grid">
         <div><strong>agent-authoring</strong></div>
         <div><strong>codebase-memory</strong></div>
@@ -280,9 +309,9 @@ const slides: Slide[] = [
         <div><strong>math-rotation</strong></div>
         <div><strong>math-geodesy</strong></div>
       </div>
-    </div><div class="bottom-callout">Install the capabilities your agents need, then configure and review them <strong>for your project.</strong></div>`,
+    </div><div class="bottom-callout">A catalog is not a trust decision. Review the source, version, permissions, and client support <strong>before adoption.</strong></div>`,
     source: `<a href="https://intelligentium.ai/">intelligentium.ai ↗</a> &nbsp; · &nbsp; <a href="https://github.com/netfabric/intelligentium">Plugin catalog ↗</a>`,
-    notes: `Intelligentium is an AI plugin marketplace built around Agent Package Manager. It publishes reusable agent capabilities in a predictable, versioned layout and lets teams install a plugin with a single command. The current catalog includes agent-authoring, codebase-memory, apm-authoring, agentic-discovery, dotnet, dotnet-rx, vscode, ucp, and the math-foundations, math-rotation, and math-geodesy plugins. A project can use these plugins to add instructions, skills, specialized agents, and supporting hooks or MCP tools without authoring everything from scratch. The repository remains the place where a team selects, configures, reviews, and versions the capabilities it actually trusts.`
+    notes: `Agent Plugins and Intelligentium solve different parts of the reuse problem. The open specification defines a portable package format; a marketplace or catalog supplies discovery and versioned distribution. This slide does not imply that every package in every catalog already conforms to the Agent Plugins v1 standard. Intelligentium is an AI plugin marketplace built around Agent Package Manager, with the shown catalog covering authoring, code intelligence, .NET, VS Code, and mathematical workflows. A team can discover a capability and install it with a single command, but installation is not adoption. Inspect the source, license, dependencies, version, client support, and requested tool permissions. Then pin, configure, and validate the plugin in the repository before relying on it.`
   },
   {
     chapter: '03 / Finding evidence',

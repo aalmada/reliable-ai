@@ -2,7 +2,7 @@
 
 A 20-minute presentation by Antão Almada on how to make AI-assisted software more predictable without trying to make the model deterministic.
 
-The talk focuses on engineering the system around the model: selecting relevant source context, enforcing repeatable checks, preventing duplication and unnecessary complexity, and giving coding agents the instructions, skills, tools, and quality gates needed to finish work reliably. It covers context limits, code intelligence with `codebase-memory-mcp`, .NET formatters and Roslyn analyzers, tests, SonarQube, Deslop, AGENTS.md, agent skills, hooks, Intelligentium, and APM.
+The talk focuses on engineering the system around the model: selecting relevant source context, enforcing repeatable checks, preventing duplication and unnecessary complexity, and giving coding agents the instructions, skills, tools, and quality gates needed to finish work reliably. It covers context limits, code intelligence with `codebase-memory-mcp`, .NET formatters and Roslyn analyzers, tests, SonarQube, Deslop, AGENTS.md, agent skills, hooks, Agent Plugins, Intelligentium, and APM.
 
 The browser deck includes presenter notes, animated diagrams, transitions, dark and light themes, and a static [PDF](./reliable-ai-code.pdf). Q&A is separate.
 
@@ -10,7 +10,7 @@ The browser deck includes presenter notes, animated diagrams, transitions, dark 
 
 - **Live deck:** <https://antaoalmada.dev/reliable-ai/>
 - **Downloadable PDF:** [reliable-ai-code.pdf](./reliable-ai-code.pdf)
-- **Duration:** 17 slides in 20 minutes, plus Q&A
+- **Duration:** 18 slides in 20 minutes, plus Q&A
 
 The presentation is available as a self-contained Reveal.js site and can be read offline after cloning the repository.
 
