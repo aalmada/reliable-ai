@@ -310,11 +310,11 @@ const slides: Slide[] = [
   },
   {
     chapter: '03 / Finding evidence',
-    title: 'A plugin standard creates portability. A marketplace creates discoverability.',
-    lead: 'Intelligentium catalogs versioned capabilities that teams can review and install through APM.',
+    title: 'intelligentium.ai is an AI plugin marketplace.',
+    lead: 'Portability makes reuse possible. A marketplace makes reusable capabilities easy to discover and evaluate.',
     className: 'intelligentium-marketplace',
     body: `<div class="split">
-      <div class="marketplace-copy"><span class="eyebrow">INTELLIGENTIUM.AI</span><h3>Find capabilities, not another prompt.</h3><p>Browse reusable capabilities for authoring, project intelligence, .NET, VS Code, and related workflows.</p><div class="terminal command"><span>$ apm install agent-authoring@intelligentium</span></div></div>
+      <div class="marketplace-copy"><span class="marketplace-label">AI PLUGIN MARKETPLACE</span><h3><a href="https://intelligentium.ai/">intelligentium.ai <span>↗</span></a></h3><p>Discover reusable capabilities for authoring, project intelligence, .NET, VS Code, and related workflows.</p><p class="marketplace-meta">Catalogued · versioned · reviewable</p></div>
       <div class="capability-grid">
         <div><strong>agent-authoring</strong></div>
         <div><strong>codebase-memory</strong></div>
@@ -330,24 +330,26 @@ const slides: Slide[] = [
       </div>
     </div><div class="bottom-callout">A catalog is not a trust decision. Review the source, version, permissions, and client support <strong>before adoption.</strong></div>`,
     source: `<a href="https://intelligentium.ai/">intelligentium.ai ↗</a> &nbsp; · &nbsp; <a href="https://github.com/netfabric/intelligentium">Plugin catalog ↗</a>`,
-    notes: `Agent Plugins and Intelligentium solve different parts of the reuse problem. The open specification defines a portable package format; a marketplace or catalog supplies discovery and versioned distribution. This slide does not imply that every package in every catalog already conforms to the Agent Plugins v1 standard. Intelligentium is an AI plugin marketplace built around Agent Package Manager, with the shown catalog covering authoring, code intelligence, .NET, VS Code, and mathematical workflows. A team can discover a capability and install it with a single command, but installation is not adoption. Inspect the source, license, dependencies, version, client support, and requested tool permissions. Then pin, configure, and validate the plugin in the repository before relying on it.`
+    notes: `Agent Plugins and intelligentium.ai solve different parts of the reuse problem. The open specification defines a portable package format, while intelligentium.ai is an AI plugin marketplace that supplies discovery and versioned distribution. This slide does not imply that every package in every marketplace already conforms to the Agent Plugins v1 standard. The intelligentium.ai catalog shown here covers authoring, code intelligence, .NET, VS Code, and mathematical workflows. Discovery is not adoption: inspect the source, license, dependencies, version, client support, and requested tool permissions. Then pin, configure, and validate the plugin in the repository before relying on it.`
   },
   {
     chapter: '03 / Finding evidence',
-    title: 'APM for your editor.',
-    lead: 'The APM extension turns agent packages into visible, reviewable dependencies.',
+    title: 'APM manages the agent supply chain.',
+    lead: 'Declare skills, plugins, and MCP servers once—then restore, verify, and govern what every agent loads.',
     className: 'apm-extension',
     body: `<div class="split">
-      <div class="apm-flow">
-        <div><span>01</span><strong>Discover</strong><small>Browse marketplace packages and MCP servers.</small></div>
-        <div><span>02</span><strong>Inspect</strong><small>Review documentation, contents, versions, and changes.</small></div>
-        <div><span>03</span><strong>Install &amp; update</strong><small>Choose workspace or global scope and confirm changes.</small></div>
-        <div><span>04</span><strong>Reproduce</strong><small>Commit <code>apm.yml</code> and <code>apm.lock.yaml</code>.</small></div>
+      <div class="marketplace-copy"><span class="marketplace-label">AGENT PACKAGE MANAGER</span><h3><a href="https://microsoft.github.io/apm/">APM <span>↗</span></a></h3><p>The dependency manager for skills, plugins, and MCP servers across the harnesses and marketplaces a team already uses.</p><p class="marketplace-meta">One manifest · one lockfile · one policy</p></div>
+      <div class="capability-grid apm-capabilities">
+        <div><span>01</span><strong>Declare once</strong><small>Keep requested dependencies in <code>apm.yml</code>.</small></div>
+        <div><span>02</span><strong>Lock exactly</strong><small>Record resolved refs, commits, and deployed file hashes.</small></div>
+        <div><span>03</span><strong>Restore together</strong><small>Use the lockfile and frozen installs on every clone and CI run.</small></div>
+        <div><span>04</span><strong>Cross-harness</strong><small>Deploy supported content in each harness’s own format.</small></div>
+        <div><span>05</span><strong>Govern sources</strong><small>Approve servers and executables through organization policy.</small></div>
+        <div><span>06</span><strong>Configure MCP</strong><small>Declare a server once and translate it for each supported harness.</small></div>
       </div>
-      <div class="editor-panel"><span class="eyebrow">VS CODE + COMPATIBLE EDITORS</span><h3>APM — Agent Package Manager</h3><p>One view for packages, installed versions, updates, marketplaces, dependencies, and security tooling.</p><div class="editor-tags"><span>Preview</span><span>Pin versions</span><span>Update</span><span>Audit</span><span>Manage MCP</span></div></div>
-    </div><div class="bottom-callout">APM handles resolution and installation. The extension makes the package workflow <strong>visible, controlled, and shareable.</strong></div>`,
-    source: `<a href="https://antaoalmada.dev/agent-package-manager-extension/">APM extension ↗</a> &nbsp; · &nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=antao-almada.apm-package-manager">VS Marketplace ↗</a>`,
-    notes: `Agent Package Manager provides the package layer for instructions, skills, plugins, and MCP servers. The independently developed APM VS Code extension adds a visual interface in VS Code and compatible editors. Users can search marketplaces, inspect package documentation and contents, preview proposed changes, choose a version, and install to the workspace or global scope. The extension also exposes installed versions, available updates, dependency and audit workflows, source management, and MCP server management. The key reproducibility point is that the project keeps apm.yml and apm.lock.yaml under version control so teammates can restore the same resolved dependencies. APM still runs the actual resolution and installation; the extension makes that lifecycle easier to discover, review, and maintain.`
+    </div><div class="bottom-callout">Prefer a visual workflow? <a href="https://antaoalmada.dev/agent-package-manager-extension/"><strong>APM for VS Code</strong> ↗</a> is a separate extension that makes APM <strong>easier to learn and use.</strong></div>`,
+    source: `<a href="https://microsoft.github.io/apm/">APM docs ↗</a> &nbsp; · &nbsp; <a href="https://antaoalmada.dev/agent-package-manager-extension/">APM for VS Code ↗</a>`,
+    notes: `APM is the open-source Agent Package Manager. It manages the agent supply chain with one dependency manifest, one lockfile, and optional organization policy for skills, plugins, and MCP servers. The manifest records what the project wants; the lockfile records the resolved refs, commits, and deployed file hashes; frozen installs and CI checks let a team detect drift. APM translates supported content and MCP declarations into each harness's format, while policy can control allowed sources, servers, and executables. APM for VS Code is a different, independently developed product: it is a graphical interface over APM for people who prefer a more visual workflow. It helps users browse, inspect, install, pin, and update through visible actions instead of memorizing commands; APM still performs dependency resolution and installation. The extension is not an official Microsoft product.`
   },
   {
     chapter: 'Discussion',
