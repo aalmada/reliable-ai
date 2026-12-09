@@ -189,6 +189,25 @@ const slides: Slide[] = [
   },
   {
     chapter: '02 / The constraint',
+    title: 'TDD gives AI a target—and AI lowers the cost of TDD.',
+    lead: 'Define observable behavior first, then let fast tests steer every small implementation step.',
+    className: 'tdd-ai',
+    body: `<div class="tdd-layout">
+      <div class="tdd-cycle" role="img" aria-label="Test-driven development cycles through red, green, and refactor">
+        <div><span>01</span><strong>RED</strong><p>Write a failing test for the next behavior.</p></div><i>→</i>
+        <div><span>02</span><strong>GREEN</strong><p>Implement the smallest change that passes it.</p></div><i>→</i>
+        <div><span>03</span><strong>REFACTOR</strong><p>Improve the design without changing behavior.</p></div>
+      </div>
+      <div class="tdd-benefits">
+        <div><span class="eyebrow">TDD IMPROVES AI RESULTS</span><p>Tests replace ambiguity with executable expectations and expose off-target code quickly.</p></div>
+        <div><span class="eyebrow">AI MAKES TDD EASIER</span><p>AI can draft edge cases, implement the minimum passing change, and assist safe refactoring.</p></div>
+      </div>
+    </div><div class="bottom-callout">Humans own the expected behavior. AI accelerates the loop. <strong>Tests decide whether the result is acceptable.</strong></div>`,
+    source: `<a href="https://martinfowler.com/bliki/TestDrivenDevelopment.html">TDD overview ↗</a> &nbsp; · &nbsp; <a href="https://learn.microsoft.com/dotnet/core/testing/unit-testing-best-practices">.NET unit-test practices ↗</a>`,
+    notes: `Test-driven development turns an outcome into an executable constraint before implementation begins. The short red-green-refactor loop starts with a test for one behavior, adds only enough code to pass, and then improves the design while the test suite stays green. That sequence is especially useful with AI because it narrows the target, reduces the opportunity for invented requirements, and gives the agent immediate deterministic feedback. AI can make the practice less laborious by proposing test cases, matching repository conventions, generating fixtures, implementing a small passing change, and proposing refactors for review. Keep the human in charge of the behavior and the test's meaning: generated tests can be weak, tautological, or repeat the same mistaken assumption as the implementation.`
+  },
+  {
+    chapter: '02 / The constraint',
     title: 'One million tokens is still not enough.',
     lead: 'Modern LLMs have much larger windows—but more context also costs more.',
     body: `<div class="window-compare"><div class="window small"><span>Typical</span><strong>200K</strong><small>token window</small></div><div class="arrow-grow">→ <small>5× larger</small></div><div class="window large"><span>Modern models</span><strong>1M</strong><small>token window</small></div><div class="window-limit"><strong>≠</strong><span>all code<br/>+ all history<br/>+ all evidence</span></div></div>
